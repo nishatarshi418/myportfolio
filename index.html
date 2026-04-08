@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nishat Arshi | Web Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">NA</div>
+            <p class="loader-text">Loading Portfolio...</p>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <span class="logo-bracket">&lt;</span>NA<span class="logo-bracket">/&gt;</span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active" onclick="closeMenu()">Home</a></li>
+            <li><a href="#about" class="nav-link" onclick="closeMenu()">About</a></li>
+            <li><a href="#skills" class="nav-link" onclick="closeMenu()">Skills</a></li>
+            <li><a href="#experience" class="nav-link" onclick="closeMenu()">Experience</a></li>
+            <li><a href="#projects" class="nav-link" onclick="closeMenu()">Projects</a></li>
+            <li><a href="#education" class="nav-link" onclick="closeMenu()">Education</a></li>
+            <li><a href="#contact" class="nav-link" onclick="closeMenu()">Contact</a></li>
+        </ul>
+        <div class="menu-btn" id="menuBtn" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Particles Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-greeting">
+                    <span class="wave">👋</span> Hello, I'm
+                </div>
+                <h1 class="hero-name">
+                    Nishat
+                    <span class="gradient-text">Arshi</span>
+                </h1>
+                <div class="hero-role-wrapper">
+                    <span class="hero-role-prefix">I'm a </span>
+                    <span class="hero-role" id="heroRole">Web Developer</span>
+                    <span class="typing-cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    A passionate web developer crafting beautiful, responsive, and user-centric 
+                    digital experiences. Currently building innovative solutions at two tech 
+                    organizations as a Web Developer Intern with expertise in MERN Stack, 
+                    WordPress & Shopify.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-folder-open"></i>
+                        <span>View My Work</span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="#" class="social-link" title="LinkedIn" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="social-link" title="GitHub" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                  
+                    <a href="mailto:nishatarshi@email.com" class="social-link" title="Email" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <div class="image-border"></div>
+                    <div class="image-glow"></div>
+               <div class="profile-img">
+                <img src="profile.jpg" alt="Nishat Arshi - Web Developer" class="profile-picture">
+                   </div>
+                    <div class="floating-elements">
+                        <div class="float-item float-1">
+                            <i class="fab fa-react fa-spin"></i> React.js
+                        </div>
+                        <div class="float-item float-2">
+                            <i class="fab fa-node-js"></i> Node.js
+                        </div>
+                        <div class="float-item float-3">
+                            <i class="fab fa-wordpress"></i> WordPress
+                        </div>
+                        <div class="float-item float-4">
+                            <i class="fab fa-shopify"></i> Shopify
+                        </div>
+                    </div>
+                </div>
+                <div class="orbit">
+                    <div class="orbit-dot"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-header">
+            <div class="section-subtitle">
+                <i class="fas fa-user"></i> About Me
+            </div>
+            <h2 class="section-title">Passionate <span class="gradient-text">Developer</span></h2>
+            <p class="section-description">
+                Transforming ideas into interactive digital realities
+            </p>
+        </div>
+        <div class="about-content">
+            <div class="about-image reveal reveal-left">
+                <div class="about-img-wrapper">
+                    <div class="about-img">
+                        <div class="code-animation">
+                            <pre><code>&lt;div class="developer"&gt;
+  &lt;h1&gt;Nishat Arshi&lt;/h1&gt;
+  &lt;p&gt;Web Developer&lt;/p&gt;
+  &lt;Skills&gt;
+    React | Node | MongoDB
+    WordPress | Shopify
+    Tailwind CSS | DaisyUI
+  &lt;/Skills&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card" data-count="4">
+                        <div class="stat-number">0+</div>
+                        <div class="stat-label">Months Experience</div>
+                    </div>
+                    <div class="stat-card" data-count="6">
+                        <div class="stat-number">0+</div>
+                        <div class="stat-label">Projects Done</div>
+                    </div>
+                    <div class="stat-card" data-count="2">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Organizations</div>
+                    </div>
+                    <div class="stat-card" data-count="12">
+                        <div class="stat-number">0+</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text reveal reveal-right">
+                <h3>Building Digital <span class="gradient-text">Excellence</span></h3>
+                <p>
+                    I'm Nishat Arshi, a dedicated web developer with a passion for creating 
+                    seamless digital experiences. With a strong foundation in both front-end 
+                    and back-end technologies, I bring ideas to life through clean, efficient code.
+                </p>
+                <p>
+                    Currently working as a Web Developer Intern at two organizations, I've gained 
+                    hands-on experience in building responsive websites using React.js, Tailwind CSS, 
+                    developing full-stack MERN applications, creating WordPress websites, and 
+                    setting up Shopify stores. I believe in continuous learning and staying 
+                    updated with the latest industry trends.
+                </p>
+                <div class="about-info">
+                    <div class="info-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>
+                            <strong>Degree</strong>
+                            B.Tech (2021-2025)
+                        </span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>
+                            <strong>Location</strong>
+                            Noida, India
+                        </span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-briefcase"></i>
+                        <span>
+                            <strong>Experience</strong>
+                            4 Months Internship
+                        </span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>
+                            <strong>Availability</strong>
+                            Open to Opportunities
+                        </span>
+                    </div>
+                </div>
+   <a href="resume.pdf" class="btn btn-primary" target="_blank">
+    <i class="fas fa-eye"></i>
+    <span>View Resume</span>
+</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="section-header">
+            <div class="section-subtitle">
+                <i class="fas fa-cogs"></i> My Skills
+            </div>
+            <h2 class="section-title">Technical <span class="gradient-text">Expertise</span></h2>
+            <p class="section-description">
+                A diverse toolkit of modern technologies and frameworks
+            </p>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category reveal">
+                <div class="skill-category-header">
+                    <div class="skill-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div>
+                        <h3>Frontend Development</h3>
+                        <p class="skill-category-desc">Building beautiful interfaces</p>
+                    </div>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-tag" data-tooltip="Markup Language">
+                        <i class="fab fa-html5"></i> HTML5
+                    </div>
+                    <div class="skill-tag" data-tooltip="Styling Language">
+                        <i class="fab fa-css3-alt"></i> CSS3
+                    </div>
+                    <div class="skill-tag" data-tooltip="Programming Language">
+                        <i class="fab fa-js"></i> JavaScript
+                    </div>
+                    <div class="skill-tag" data-tooltip="UI Library">
+                        <i class="fab fa-react"></i> React.js
+                    </div>
+                    <div class="skill-tag" data-tooltip="CSS Framework">
+                        <i class="fas fa-wind"></i> Tailwind CSS
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-header">
+                    <div class="skill-icon skill-icon-2">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <div>
+                        <h3>Backend Development</h3>
+                        <p class="skill-category-desc">Powering server-side logic</p>
+                    </div>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-tag" data-tooltip="Runtime Environment">
+                        <i class="fab fa-node-js"></i> Node.js
+                    </div>
+                    <div class="skill-tag" data-tooltip="Web Framework">
+                        <i class="fas fa-code"></i> Express.js
+                    </div>
+                    <div class="skill-tag" data-tooltip="API Architecture">
+                        <i class="fas fa-exchange-alt"></i> REST API
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-header">
+                    <div class="skill-icon skill-icon-3">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div>
+                        <h3>Database</h3>
+                        <p class="skill-category-desc">Managing data efficiently</p>
+                    </div>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-tag" data-tooltip="NoSQL Database">
+                        <i class="fas fa-leaf"></i> MongoDB
+                    </div>
+                    <div class="skill-tag" data-tooltip="Relational Database">
+                        <i class="fas fa-table"></i> SQL
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-header">
+                    <div class="skill-icon skill-icon-4">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div>
+                        <h3>Design & CMS</h3>
+                        <p class="skill-category-desc">Creating visual experiences</p>
+                    </div>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-tag" data-tooltip="Design Tool">
+                        <i class="fab fa-figma"></i> Figma
+                    </div>
+                    <div class="skill-tag" data-tooltip="CMS Platform">
+                        <i class="fab fa-wordpress"></i> WordPress
+                    </div>
+                    <div class="skill-tag" data-tooltip="E-commerce Platform">
+                        <i class="fab fa-shopify"></i> Shopify
+                    </div>
+                    <div class="skill-tag" data-tooltip="UI Component Library">
+                        <i class="fas fa-cube"></i> DaisyUI
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skill Progress Bars -->
+        <div class="skill-bars reveal">
+            <h3 class="skill-bars-title">Proficiency Levels</h3>
+            <div class="skill-bar-item">
+                <div class="skill-bar-header">
+                    <span><i class="fab fa-react"></i> React.js & Tailwind CSS</span>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="90"></div>
+                </div>
+            </div>
+            <div class="skill-bar-item">
+                <div class="skill-bar-header">
+                    <span><i class="fab fa-node-js"></i> Node.js & Express.js</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="85"></div>
+                </div>
+            </div>
+            <div class="skill-bar-item">
+                <div class="skill-bar-header">
+                    <span><i class="fab fa-wordpress"></i> WordPress & Shopify</span>
+                    <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="88"></div>
+                </div>
+            </div>
+            <div class="skill-bar-item">
+                <div class="skill-bar-header">
+                    <span><i class="fas fa-database"></i> MongoDB & SQL</span>
+                    <span class="skill-percent">82%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="82"></div>
+                </div>
+            </div>
+            <div class="skill-bar-item">
+                <div class="skill-bar-header">
+                    <span><i class="fab fa-figma"></i> UI/UX & Figma</span>
+                    <span class="skill-percent">78%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="78"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="section-header">
+            <div class="section-subtitle">
+                <i class="fas fa-briefcase"></i> Experience
+            </div>
+            <h2 class="section-title">Professional <span class="gradient-text">Journey</span></h2>
+            <p class="section-description">
+                Building expertise through hands-on experience
+            </p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-dot">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-date">
+                        <i class="fas fa-calendar-alt"></i> july 2023- aug2023
+                    </div>
+                    <h3>Web Developer Intern</h3>
+                    <h4><i class="fas fa-building"></i> Octanet</h4>
+                    <p>Working on developing responsive web applications and implementing modern frontend solutions using html css javascript</p>
+                    <ul>
+                        <li>Developed responsive UIs using React.js, Tailwind CSS, and JavaScript</li>
+                        <li>Created reusable components using DaisyUI component library</li>
+                       
+                    </ul>
+                    <div class="timeline-tags">
+                        <span>HTML</span>
+                        <span>Tailwind CSS</span>
+                        <span>CSS</span>
+                        <span>JAVASCRIPT</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-dot">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-date">
+                        <i class="fas fa-calendar-alt"></i> oct 2025-jan 2026
+                    </div>
+                    <h3>Web Developer Intern</h3>
+                    <h4><i class="fas fa-building"></i> CROBSTACLE</h4>
+                    <p>Specializing in WordPress and Shopify development for diverse client requirements.</p>
+                    <ul>
+                        <li>Created custom WordPress websites including Luxenest Interiors</li>
+                        <li>Built and customized Shopify stores with unique branding</li>
+                        <li>Implemented responsive designs using HTML, CSS, Wordpress,ShopifyLiquid and JavaScript</li>
+                        <li>Provided technical support, maintenance, and performance optimization</li>
+                    </ul>
+                    <div class="timeline-tags">
+                        <span>WordPress</span>
+                        <span>Shopify</span>
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="section-header">
+            <div class="section-subtitle">
+                <i class="fas fa-folder-open"></i> Portfolio
+            </div>
+            <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+            <p class="section-description">
+                A showcase of my recent work and creative solutions
+            </p>
+        </div>
+        <div class="project-filters reveal">
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-th"></i> All
+            </button>
+            <button class="filter-btn" data-filter="mern">
+                <i class="fas fa-layer-group"></i> MERN Stack
+            </button>
+            <button class="filter-btn" data-filter="react">
+                <i class="fab fa-react"></i> React
+            </button>
+            <button class="filter-btn" data-filter="wordpress">
+                <i class="fab fa-wordpress"></i> WordPress
+            </button>
+            <button class="filter-btn" data-filter="shopify">
+                <i class="fab fa-shopify"></i> Shopify
+            </button>
+            <button class="filter-btn" data-filter="html">
+                <i class="fab fa-html5"></i> HTML/CSS
+            </button>
+        </div>
+        <div class="projects-grid">
+
+            <!-- Project 1: Food Delivery Website -->
+            <div class="project-card reveal" data-category="react">
+                <div class="project-image">
+                    <div class="project-img project-gradient-1">
+                        <div class="project-icon-wrapper">
+                            <i class="fas fa-hamburger"></i>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://food-delivery-app-navy-pi.vercel.app/" class="project-link" title="Live Demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/nishatarshi418/FoodDeliveryApp" class="project-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-badge">Featured</div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">React.js</span>
+                    <h3>Food Delivery Website</h3>
+                    <p>A modern food delivery platform with intuitive UI, restaurant listings, menu browsing, cart functionality, and seamless ordering experience.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Developer Dude -->
+            <div class="project-card reveal" data-category="mern">
+                <div class="project-image">
+                    <div class="project-img project-gradient-2">
+                        <div class="project-icon-wrapper">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://github.com/nishatarshi418/developerdude-web" class="project-link" title="Live Demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/nishatarshi418/developerdude-web" class="project-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-badge">MERN</div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">MERN Stack</span>
+                    <h3>Developer Dude</h3>
+                    <p>A full-stack developer community platform with user authentication, profiles, project showcases, and collaboration features built with MERN stack.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Express.js</span>
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">DaisyUI</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Luxenest Interiors -->
+            <div class="project-card reveal" data-category="wordpress">
+                <div class="project-image">
+                    <div class="project-img project-gradient-3">
+                        <div class="project-icon-wrapper">
+                            <i class="fas fa-couch"></i>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="Live Demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">WordPress</span>
+                    <h3>Luxenest Interiors</h3>
+                    <p>An elegant interior design company website showcasing portfolio, services, client testimonials, and contact functionality with premium aesthetics.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">WordPress</span>
+                        <span class="tech-tag">Elementor</span>
+                        <span class="tech-tag">Custom Theme</span>
+                        <span class="tech-tag">Responsive</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: Shopify Store -->
+            <div class="project-card reveal" data-category="shopify">
+                <div class="project-image">
+                    <div class="project-img project-gradient-4">
+                        <div class="project-icon-wrapper">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="Live Demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-badge">E-commerce</div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Shopify</span>
+                    <h3>Shopify Store</h3>
+                    <p>A fully functional e-commerce store with custom theme, product catalog, cart system, secure checkout, and integrated payment gateways.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Shopify</span>
+                        <span class="tech-tag">Liquid</span>
+                        <span class="tech-tag">Custom Theme</span>
+                        <span class="tech-tag">Apps Integration</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5: Responsive UI -->
+            <div class="project-card reveal" data-category="react">
+                <div class="project-image">
+                    <div class="project-img project-gradient-5">
+                        <div class="project-icon-wrapper">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://responsive-website-navy-zeta.vercel.app/" class="project-link" title="Live Demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/nishatarshi418/ResponsiveWebsite" class="project-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">React.js</span>
+                    <h3>Responsive UI</h3>
+                    <p>A pixel-perfect responsive user interface design with modern components, smooth animations, and cross-device compatibility.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Responsive</span>
+                    </div>
+                </div>
+            </div>
+
+            <!--project-6 text converter-->
+
+              <div class="project-card reveal" data-category="html">
+            <div class="project-image">
+                <div class="project-img project-gradient-7">
+                    <div class="project-icon-wrapper">
+                        <i class="fas fa-text-height"></i>
+                    </div>
+                </div>
+                <div class="project-overlay">
+                    <div class="project-links">
+                        <a href="https://aquamarine-paprenjak-a99776.netlify.app/" class="project-link" title="Live Demo" target="_blank">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://github.com/nishatarshi418/Textconverter" class="project-link" title="GitHub" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-badge">Utility Tool</div>
+            </div>
+            <div class="project-info">
+                <span class="project-category">HTML/CSS/JS</span>
+                <h3>Text Converter</h3>
+                <p>A powerful text manipulation tool that converts text between uppercase, lowercase, title case, reverse text, remove spaces, and more with real-time character & word count.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+            </div>
+        </div>
+
+            <!-- Project 6: Netflix Clone -->
+            <div class="project-card reveal" data-category="html">
+                <div class="project-image">
+                    <div class="project-img project-gradient-6">
+                        <div class="project-icon-wrapper">
+                            <i class="fas fa-film"></i>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://github.com/nishatarshi418/Netflix-clone" class="project-link" title="Live Demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/nishatarshi418/Netflix-clone" class="project-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-badge">Clone</div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">HTML/CSS</span>
+                    <h3>Netflix Clone</h3>
+                    <p>A pixel-perfect Netflix homepage clone featuring hero section, movie carousels, responsive design, and hover effects mimicking the original platform.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">Responsive</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+   <!-- Education Section -->
+<section class="education" id="education">
+    <div class="section-header">
+        <div class="section-subtitle">
+            <i class="fas fa-graduation-cap"></i> Education
+        </div>
+        <h2 class="section-title">Academic <span class="gradient-text">Background</span></h2>
+        <p class="section-description">
+            Building a strong foundation for technical excellence
+        </p>
+    </div>
+    
+    <div class="education-container">
+        <div class="education-card reveal">
+            <!-- Decorative Elements -->
+            <div class="education-decoration">
+                <div class="edu-circle edu-circle-1"></div>
+                <div class="edu-circle edu-circle-2"></div>
+                <div class="edu-circle edu-circle-3"></div>
+                <div class="edu-circle edu-circle-4"></div>
+            </div>
+
+            <!-- Card Header -->
+            <div class="education-header">
+                <div class="education-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+                <h3>Bachelor of Technology (B.Tech)</h3>
+                <h4><i class="fas fa-map-marker-alt"></i> Uttarakhand Technical University</h4>
+            </div>
+
+            <!-- Card Body -->
+            <div class="education-body">
+                <p class="edu-desc">
+                    Pursuing comprehensive engineering program with a strong focus on 
+                    Computer Science, Web Technologies, and Modern Software Development practices.
+                </p>
+
+                <div class="edu-year">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>2021 - 2025</span>
+                </div>
+
+                <div class="cgpa-container">
+                    <div class="cgpa">
+                        <div class="cgpa-inner">
+                            <div class="cgpa-star">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="cgpa-text">
+                                <div class="cgpa-number" data-target="8.21">0.00</div>
+                                <div class="cgpa-label">CGPA Score</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="edu-highlights">
+                    <div class="edu-highlight-item">
+                        <i class="fas fa-award"></i>
+                        <span>Academic Excellence</span>
+                    </div>
+                    <div class="edu-highlight-item">
+                        <i class="fas fa-code"></i>
+                        <span>6+ Web Projects</span>
+                    </div>
+                    <div class="edu-highlight-item">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>Tech Enthusiast</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+  <!-- Contact Section -->
+<section class="contact" id="contact">
+    <div class="section-header">
+        <div class="section-subtitle">
+            <i class="fas fa-envelope"></i> Get In Touch
+        </div>
+        <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+        <p class="section-description">
+            Have a project in mind? Let's create something amazing!
+        </p>
+    </div>
+
+    <div class="contact-content">
+        <!-- Contact Info Side -->
+        <div class="contact-info reveal reveal-left">
+            <h3>Start a <span class="gradient-text">Conversation</span></h3>
+            <p>
+                I'm always excited to connect with fellow developers, potential clients, 
+                and anyone interested in creating impactful digital experiences. Whether 
+                you have a project idea, a job opportunity, or just want to say hello — 
+                feel free to reach out!
+            </p>
+
+            <div class="contact-details">
+                <div class="contact-item">
+                    <div class="contact-item-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-item-text">
+                        <h4>Email Address</h4>
+                        <a href="mailto:nishatarshi@email.com">nishatarshi418@email.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-item-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="contact-item-text">
+                        <h4>Phone Number</h4>
+                        <a href="tel:+919876543210">+91 8210072115</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-item-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-item-text">
+                        <h4>Location</h4>
+                        <p>Noida, India</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-socials-wrapper">
+                <h4>Follow Me On</h4>
+                <div class="contact-socials">
+                    <a href="https://www.linkedin.com/in/nishat-arshi-b868a324a" class="social-link" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/nishatarshi418" class="social-link" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                   
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form Side -->
+        <div class="contact-form reveal reveal-right">
+            <div class="contact-form-header">
+                <h4>Send Me a Message</h4>
+                <p>I'll get back to you within 24 hours</p>
+            </div>
+
+            <form id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name <span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            <i class="fas fa-user form-icon"></i>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email <span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            <i class="fas fa-envelope form-icon"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject <span class="required">*</span></label>
+                    <div class="input-wrapper">
+                        <input type="text" id="subject" name="subject" placeholder="Project Discussion" required>
+                        <i class="fas fa-tag form-icon"></i>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message <span class="required">*</span></label>
+                    <div class="input-wrapper">
+                        <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+                        <i class="fas fa-comment-dots form-icon textarea-icon"></i>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-submit">
+                    <span>Send Message</span>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+
+            <div class="form-decoration"></div>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>Nishat Arshi<span class="logo-bracket">/&gt;</span>
+                </div>
+                <p>Crafting digital experiences that inspire and engage. Specialized in React.js, MERN Stack, WordPress & Shopify development.</p>
+            </div>
+            <div class="footer-nav">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-envelope"></i> nishatarshi@email.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Noida, India</p>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/nishat-arshi-b868a324a" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/nishatarshi418" class="social-link"><i class="fab fa-github"></i></a>
+                 
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Nishat Arshi. All rights reserved. Designed & Built with <span class="heart">❤</span> using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
